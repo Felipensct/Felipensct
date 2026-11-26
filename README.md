@@ -3,6 +3,8 @@
 Backend dev from São José dos Campos, Brazil. I mostly write **Go** and spend a lot of time thinking about distributed systems, queues and how things fail.
 Right now I'm a Backend Developer at **iez! telecom**, and I'm finishing my Computer Engineering degree at UNIVAP.
 
+This GitHub is my playground. Work is mostly Go, so here I use side projects to try tools and stacks I don't get to touch day to day. That's why there isn't much Go around here (for now).
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipensct/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipensct.silva@gmail.com)
 
