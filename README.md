@@ -29,6 +29,7 @@ This GitHub is my playground: side projects where I try out tools and stacks I d
 | [Cashex](https://github.com/Felipensct/Cashex) | Personal tool to import credit card statements and see where the money goes, with auto-categorization you can correct | FastAPI, React |
 | [mamografia-ia-analysis](https://github.com/Felipensct/mamografia-ia-analysis) | Web platform that uses AI to help classify mammograms (BI-RADS), with DICOM support | FastAPI, Vue 3, Gemini, OpenCV |
 | [projeto-pentest-univap](https://github.com/Felipensct/projeto-pentest-univap) | Uni project: real-time detection of SQLi, XSS and brute force attacks using ML | Python, Flask, scikit-learn, Docker |
+| [Felari](https://github.com/Felipensct/Felari) | Uni project: production management app with production orders, serial number generation and traceability | Python, Flask, SQLAlchemy |
 
 ## Stats
 
